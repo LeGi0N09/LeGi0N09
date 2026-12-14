@@ -133,7 +133,3 @@
 <p align="center">
   <sub>⚡️ Priyansh Modi</sub>
 </p>
-
-<p align="center">
-  <sub>⚡️ Priyansh Modi · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
-</p>
