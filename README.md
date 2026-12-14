@@ -1,113 +1,54 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm ⚡️Priyansh Modi</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <img src="https://www.gitskins.com/api/section/stats?username=legi0n09&theme=github-dark&mode=dark" alt="legi0n09's GitHub Stats" width="49%" /> -->
+  <img src="https://streak-stats.demolab.com/?user=legi0n09&theme=nightowl&hide_border=true&cache_seconds=86400" alt="legi0n09's GitHub Streak"  />
+</p>
+
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=legi0n09&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=legi0n09&theme=github-dark&mode=dark" alt="⚡️Priyansh Modi's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=legi0n09&theme=github-dark&mode=dark" alt="legi0n09's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20%E2%9A%A1%EF%B8%8FPriyansh%20Modi" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
+
 <div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · legi0n09</sub></p>
-<h1>Priyansh Modi</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Data Engineer | Python, Scala, Spark, SQL, AWS | Working with Kafka, Snowflake, Databricks | Passionate about big data &amp; scalable pipelines</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/legi0n09">GitHub</a> &nbsp;·&nbsp; <a href="https://priyanshmodi.com">Website</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/76965511?u=2c38cabc991c9917cef6682129b1d6aee6fe1c4b&amp;v=4" width="180" alt="Priyansh Modi GitHub avatar" />
-</td>
-</tr>
-</table>
+  <!---->
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+<p align="center"><sub>⚡️Priyansh Modi</sub></p>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · CSS · ASP.NET</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 11 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>181 contributions · 64 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Data Engineer | Python, Scala, Spark, SQL, AWS | Working with Kafka, Snowflake, Databricks | Passionate about big data &amp; scalable pipelines</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>11</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>181</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>7</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=legi0n09"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Priyansh Modi GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&repos=legi0n09%2FGitWidgets&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&repos=legi0n09%2FGitWidgets&v=recruiter-projects-1&mode=dark" width="100%" alt="Priyansh Modi selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/LeGi0N09/GitWidgets">GitWidgets</a></h3>
-<p># GitWidgets Beautiful, dynamic widgets for GitHub README pages - Display your skills, profile stats, and more with customizable themes</p>
-<p><sub>TypeScript · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/LeGi0N09/GitWidgets">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Priyansh Modi technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>33% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>24% of public code</sub></td>
-<td width="20%" align="center"><strong>ASP.NET</strong><br /><sub>21% of public code</sub></td>
-<td width="20%" align="center"><strong>C#</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>6% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Priyansh Modi contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/legi0n09">GitHub</a><br /><a href="https://priyanshmodi.com">Website</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Priyansh Modi · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=legi0n09">GitSkins</a></sub></p>
+<p align="center"><sub>⚡️Priyansh Modi · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
