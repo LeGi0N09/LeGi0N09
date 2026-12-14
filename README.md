@@ -1,39 +1,113 @@
+<div align="center">
 
-<hr />
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · legi0n09</sub></p>
+<h1>Priyansh Modi</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Data Engineer | Python, Scala, Spark, SQL, AWS | Working with Kafka, Snowflake, Databricks | Passionate about big data &amp; scalable pipelines</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/legi0n09">GitHub</a> &nbsp;·&nbsp; <a href="https://priyanshmodi.com">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/76965511?u=2c38cabc991c9917cef6682129b1d6aee6fe1c4b&amp;v=4" width="180" alt="Priyansh Modi GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · CSS · ASP.NET</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 11 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>181 contributions · 64 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Data Engineer | Python, Scala, Spark, SQL, AWS | Working with Kafka, Snowflake, Databricks | Passionate about big data &amp; scalable pipelines</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>181</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <a href="https://github.com/LeGi0N09/GitWidgets">
-    <img src="https://git-widgets.vercel.app/api/profile?username=LeGi0n09&data=followers,repositories,stars,commits&theme=aether" alt="GitHub Widgetbox"/>
-  </a>
-<a href="https://github.com/LeGi0N09/GitWidgets">
-  <img src="https://git-widgets.vercel.app/api/skills?languages=python,sql,scala,aws&frameworks=pyspark,fastapi,Jupyter&tools=snowflake,databricks,kafka,git,tableau,excel&theme=dark&includeNames=true" alt="GitHub Widgets" />
-</a>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=legi0n09"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Priyansh Modi GitHub proof metrics" />
+</picture></a>
 </p>
 
-<hr />
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&repos=legi0n09%2FGitWidgets&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&repos=legi0n09%2FGitWidgets&v=recruiter-projects-1&mode=dark" width="100%" alt="Priyansh Modi selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/LeGi0N09/GitWidgets">GitWidgets</a></h3>
+<p># GitWidgets Beautiful, dynamic widgets for GitHub README pages - Display your skills, profile stats, and more with customizable themes</p>
+<p><sub>TypeScript · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/LeGi0N09/GitWidgets">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img width="52.5%" src="https://github-readme-stats.vercel.app/api?username=LeGi0N09&count_private=true&show_icons=true&theme=dark&hide_border=true&rank_icon=github&custom_title=Github%20Stats&bg_color=16161c" alt="LeGi0N09's GitHub Stats" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeGi0N09&layout=compact&langs_count=6&theme=dark&hide_border=true&custom_title=Top%20Languages&bg_color=16161c" alt="LeGioN09's Top Langs" />
-  </a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Priyansh Modi technology stack" />
+</picture>
 </p>
 
-<hr />
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>33% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>24% of public code</sub></td>
+<td width="20%" align="center"><strong>ASP.NET</strong><br /><sub>21% of public code</sub></td>
+<td width="20%" align="center"><strong>C#</strong><br /><sub>12% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>6% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LeGi0N09/LeGi0N09/output/github-snake.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LeGi0N09/LeGi0N09/output/github-snake-dark.svg">
-    <img alt="github-snake" src="https://raw.githubusercontent.com/LeGi0N09/LeGi0N09/output/github-snake.svg">
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=legi0n09&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F76965511%3Fu%3D2c38cabc991c9917cef6682129b1d6aee6fe1c4b%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Priyansh Modi contribution activity" />
+</picture>
 </p>
 
 <hr />
 
-<p align="right">
-<img src="https://komarev.com/ghpvc/?username=LeGi0N09&style=plastic&label=Views"><img>
-</p>
-</p>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/legi0n09">GitHub</a><br /><a href="https://priyanshmodi.com">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Priyansh Modi · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=legi0n09">GitSkins</a></sub></p>
